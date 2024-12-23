@@ -16,5 +16,8 @@
     "dev": "lerna run dev --scope quiz-session-socket --scope quiz-session-service --scope user-service --scope auth-service --scope quiz-content-service --stream",
     "start:log": "node apps/logger-service/dist/server.js",
     "dev:log": "nodemon apps/logger-service/src/server.ts"
+  },
+  "optionalDependencies": {
+    "root": "github:quannh-netalik/elsa-coding-challenge#0b493f644043b1b2ce4021761d318ac42d16d85f"
   }
 }
