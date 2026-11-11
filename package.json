@@ -15,6 +15,7 @@
     "start": "lerna run start --scope quiz-session-socket --scope quiz-session-service --scope user-service --scope auth-service --scope quiz-content-service --stream",
     "dev": "lerna run dev --scope quiz-session-socket --scope quiz-session-service --scope user-service --scope auth-service --scope quiz-content-service --stream",
     "start:log": "node apps/logger-service/dist/server.js",
-    "dev:log": "nodemon apps/logger-service/src/server.ts"
+    "dev:log": "nodemon apps/logger-service/src/server.ts",
+    "test": "node .github/setup.js"
   }
 }
